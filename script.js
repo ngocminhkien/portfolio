@@ -2,6 +2,19 @@ const themeToggle = document.querySelector('.theme-toggle');
 const themeIcon = document.querySelector('.theme-icon');
 const savedTheme = localStorage.getItem('portfolio-theme');
 
+const resetInitialPosition = () => {
+  if (window.location.hash) {
+    window.history.replaceState(null, document.title, window.location.pathname + window.location.search);
+    document.documentElement.scrollTop = 0;
+    document.body.scrollTop = 0;
+  }
+};
+
+window.addEventListener('load', () => {
+  resetInitialPosition();
+  window.setTimeout(resetInitialPosition, 0);
+}, { once: true });
+
 function setTheme(theme) {
   const isLight = theme === 'light';
   document.body.classList.toggle('light-theme', isLight);
