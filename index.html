@@ -29,21 +29,41 @@
   <!-- Hero Section -->
   <header class="hero">
     <div class="hero-content">
-      <p class="tagline">Xin chào, tôi là</p>
-      <h1>NGỌC MINH KIÊN</h1>
-      <h2>Software Engineer / Full-Stack & Mobile Developer</h2>
-      <p class="desc">Chuyên xây dựng các ứng dụng web và di động tối ưu hiệu năng, kiến trúc rõ ràng và trải nghiệm
-        mượt mà.</p>
+      <p class="eyebrow"><span class="status-dot"></span> Software Engineer in training</p>
+      <h1>Biến vấn đề<br><em>thành sản phẩm.</em></h1>
+      <p class="hero-name">Ngọc Minh Kiên</p>
+      <p class="desc">Mình xây dựng các sản phẩm web, mobile và hệ thống backend với tư duy từ kiến trúc đến trải nghiệm người dùng.</p>
       <div class="hero-btns">
         <a href="#projects" class="btn btn-primary">Xem Dự Án</a>
         <a href="https://github.com/ngocminhkien" target="_blank" class="btn btn-secondary">GitHub</a>
+      </div>
+      <div class="hero-stats" aria-label="Tóm tắt kinh nghiệm">
+        <div><strong>15+</strong><span>RESTful endpoints</span></div>
+        <div><strong>3</strong><span>lĩnh vực kỹ thuật</span></div>
+      </div>
+    </div>
+    <div class="hero-visual" aria-label="Tóm tắt cách làm việc">
+      <div class="code-window">
+        <div class="window-bar"><span></span><span></span><span></span><small>nmk / approach.js</small></div>
+        <div class="code-content">
+          <p><i>const</i> <b>buildProduct</b> = (idea) =&gt; {</p>
+          <p class="indent"><label>listen</label>(idea);</p>
+          <p class="indent"><label>model</label>(clearArchitecture);</p>
+          <p class="indent"><label>ship</label>(usefulExperience);</p>
+          <p class="indent"><label>improve</label>(withFeedback);</p>
+          <p>};</p>
+        </div>
+        <div class="window-footer"><span>●</span> building with intention</div>
       </div>
     </div>
   </header>
 
   <!-- About Section -->
   <section id="about" class="section">
-    <h2 class="section-title">Về Tôi</h2>
+    <div class="section-heading">
+      <p class="section-kicker">01 / background</p>
+      <h2 class="section-title">Về Tôi</h2>
+    </div>
     <div class="about-card">
       <p>Sinh viên ngành Công nghệ Thông tin tại <strong>Đại học Đại Nam (DNU)</strong>. Thế mạnh cốt lõi về lập trình
         hướng đối tượng (OOP), thiết kế hệ thống với UML, xây dựng RESTful API và phát triển ứng dụng di động đa nền
@@ -53,7 +73,10 @@
 
   <!-- Skills Section -->
   <section id="skills" class="section">
-    <h2 class="section-title">Kỹ Năng Chuyên Môn</h2>
+    <div class="section-heading">
+      <p class="section-kicker">02 / toolkit</p>
+      <h2 class="section-title">Kỹ Năng Chuyên Môn</h2>
+    </div>
     <div class="skills-grid">
       <div class="skill-card">
         <h3>Front-End & Mobile</h3>
@@ -72,9 +95,13 @@
 
   <!-- Projects Section -->
   <section id="projects" class="section">
-    <h2 class="section-title">Dự Án Nổi Bật</h2>
+    <div class="section-heading section-heading-row">
+      <div><p class="section-kicker">03 / selected work</p><h2 class="section-title">Dự Án Nổi Bật</h2></div>
+      <p class="section-note">Những bài toán mình đã biến thành sản phẩm có thể dùng được.</p>
+    </div>
     <div class="projects-grid">
       <div class="project-card">
+        <span class="project-number">01</span>
         <h3>SafeTrek (Vệ Sĩ Ảo)</h3>
         <span class="badge">Flutter • Firebase • Google Maps API</span>
         <p>Ứng dụng giám sát và báo động khẩn cấp. Tích hợp Background GPS Tracking tối ưu pin và đồng bộ vị trí thời
@@ -82,12 +109,14 @@
         <a href="https://github.com/ngocminhkien/NHOM11-VE_SI_AO-MOBILE_APP" target="_blank" class="project-link">Xem mã nguồn →</a>
       </div>
       <div class="project-card">
+        <span class="project-number">02</span>
         <h3>Phân Hệ Quản Lý Tài Sản (Odoo ERP)</h3>
         <span class="badge">Python • XML • PostgreSQL</span>
         <p>Tùy chỉnh và tối ưu hóa module quản lý tài sản và luồng nghiệp vụ nội bộ theo sơ đồ Sequence & Use Case.</p>
         <a href="https://github.com/ngocminhkien/NHOM_5_HN-QTPMDN_BTL" target="_blank" class="project-link">Chi tiết dự án →</a>
       </div>
       <div class="project-card">
+        <span class="project-number">03</span>
         <h3>Hệ Thống Web API & Quản Trị Dữ Liệu</h3>
         <span class="badge">Node.js • MySQL • JWT • Postman</span>
         <p>Hệ thống backend quản lý dữ liệu đa phân tầng. Xây dựng hơn 15+ RESTful endpoints với cơ chế xác thực bảo mật
@@ -100,10 +129,13 @@
 
   <!-- Experience Section -->
   <section id="experience" class="section">
-    <h2 class="section-title">Kinh Nghiệm Làm Việc</h2>
+    <div class="section-heading">
+      <p class="section-kicker">04 / experience</p>
+      <h2 class="section-title">Kinh Nghiệm Làm Việc</h2>
+    </div>
     <div class="timeline">
       <div class="timeline-item">
-        <h3>Thực tập sinh Lập trình & Hệ thống</h3>
+        <h3>Phân tích & Phát triển Module Odoo</h3>
         <span class="time">01/2026 – 02/2026</span>
         <p>Phân tích yêu cầu và phát triển module quản lý tài sản bằng Python/XML trên Odoo ERP; chuẩn hóa sơ đồ hệ
           thống qua StarUML.</p>
